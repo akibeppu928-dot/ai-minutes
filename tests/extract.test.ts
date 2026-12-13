@@ -49,3 +49,10 @@ test("拒否・打ち切り・失敗は502", async () => {
   parse.mockRejectedValueOnce(new Error("x"));
   expect((await POST(req({ segments }))).status).toBe(502);
 });
+test("抽出基準: 保留の決定は決定事項、発言欄に文字起こしへの感想を書かない", async () => {
+  await POST(req({ segments }));
+  const system = parse.mock.calls[0][0].system;
+  expect(system).toContain("保留にすると決めたことは、決定事項に入れる");
+  expect(system).toContain("文字起こしの品質・表記・重複についての感想は書かない");
+  expect(system).toContain("同じ内容は1回にまとめる");
+});
