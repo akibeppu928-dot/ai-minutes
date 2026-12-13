@@ -1,0 +1,28 @@
+:root { color-scheme: light; --ink: #1d2a2a; --muted: #5a6b6a; --line: #d8e0de; --accent: #1f5f5b; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #f5f7f6; color: var(--ink); font: 16px/1.75 system-ui, -apple-system, "Hiragino Sans", sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 24px 16px 48px; }
+h1 { font-size: clamp(24px, 7vw, 32px); margin: 0 0 4px; }
+h2 { font-size: 19px; margin: 0 0 8px; }
+h3 { font-size: 16px; margin: 20px 0 4px; color: var(--accent); }
+.ph { display: inline-block; }
+section { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 16px; margin-top: 16px; }
+.note { color: var(--muted); font-size: 14px; margin: 0 0 12px; }
+label { display: block; font-size: 14px; margin-bottom: 12px; }
+input { display: block; width: 100%; min-width: 0; min-height: 44px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; font: inherit; background: #fff; }
+input[type="file"] { padding: 9px; font-size: 14px; }
+button { min-height: 44px; padding: 8px 18px; border: 1px solid var(--accent); border-radius: 8px; background: var(--accent); color: #fff; font: inherit; cursor: pointer; }
+button.sub, button.icon { background: #fff; color: var(--accent); }
+button.icon { flex: 0 0 44px; padding: 0; display: grid; place-items: center; }
+button:disabled { opacity: 0.45; cursor: default; }
+.row { display: flex; gap: 8px; margin-bottom: 8px; }
+.row input { flex: 1; }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.status { margin: 16px 0 0; color: var(--accent); }
+.error { margin: 12px 0; color: #a12622; }
+.lines { list-style: none; padding: 0; margin: 0 0 12px; }
+.lines li { display: flex; gap: 10px; padding: 6px 0; border-bottom: 1px solid var(--line); }
+.lines time { flex: 0 0 auto; color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; }
+.lines span { min-width: 0; overflow-wrap: anywhere; }
+footer { margin-top: 24px; font-size: 13px; color: var(--muted); }
+footer a { display: block; min-height: 44px; padding-top: 8px; color: var(--accent); }
