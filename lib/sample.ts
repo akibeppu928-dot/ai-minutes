@@ -23,6 +23,7 @@ export const sampleSegments: Segment[] = lines.map(([start, text], i) => ({
 export const sampleMinutes: Minutes = {
   decisions: [
     { text: "丼容器を今週中に追加発注する", time: "00:00:34" },
+    { text: "ピッキングの順番を変える案は保留にし、一度試してから決める", time: "00:01:10" },
     { text: "年末の最終出荷日は12月28日", time: "00:01:23" },
   ],
   todos: [
